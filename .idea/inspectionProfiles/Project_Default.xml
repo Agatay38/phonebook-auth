@@ -1,0 +1,75 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="appnope" />
+          <option value="asttokens" />
+          <option value="backcall" />
+          <option value="beautifulsoup4" />
+          <option value="commonmark" />
+          <option value="debugpy" />
+          <option value="decorator" />
+          <option value="defusedxml" />
+          <option value="entrypoints" />
+          <option value="executing" />
+          <option value="fastjsonschema" />
+          <option value="importlib-metadata" />
+          <option value="ipykernel" />
+          <option value="ipython" />
+          <option value="ipython-genutils" />
+          <option value="ipywidgets" />
+          <option value="jedi" />
+          <option value="jupyter-client" />
+          <option value="jupyter-core" />
+          <option value="jupyterlab-pygments" />
+          <option value="jupyterlab-widgets" />
+          <option value="matplotlib-inline" />
+          <option value="mistune" />
+          <option value="nbclient" />
+          <option value="nbconvert" />
+          <option value="nbformat" />
+          <option value="nest-asyncio" />
+          <option value="notebook" />
+          <option value="pandocfilters" />
+          <option value="parso" />
+          <option value="pexpect" />
+          <option value="pickleshare" />
+          <option value="prometheus-client" />
+          <option value="prompt-toolkit" />
+          <option value="ptyprocess" />
+          <option value="pure-eval" />
+          <option value="Pygments" />
+          <option value="Pympler" />
+          <option value="pyparsing" />
+          <option value="pyrsistent" />
+          <option value="pytz-deprecation-shim" />
+          <option value="pyzmq" />
+          <option value="rich" />
+          <option value="semver" />
+          <option value="Send2Trash" />
+          <option value="soupsieve" />
+          <option value="stack-data" />
+          <option value="terminado" />
+          <option value="tinycss2" />
+          <option value="toolz" />
+          <option value="traitlets" />
+          <option value="tzlocal" />
+          <option value="validators" />
+          <option value="wcwidth" />
+          <option value="widgetsnbextension" />
+          <option value="zipp" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N813" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>

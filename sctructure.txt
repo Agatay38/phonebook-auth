@@ -1,0 +1,26 @@
+phonebook-auth/
+├─ app/
+│   ├─ __init__.py
+│   ├─ auth.py
+│   ├─ config.py
+│   ├─ crud.py
+│   ├─ database.py
+│   ├─ main.py
+│   ├─ models.py
+│   ├─ schemas.py
+│   └─ routers/
+│       ├─ __init__.py
+│       ├─ auth_router.py
+│       └─ users_router.py
+├─ tests/
+│   ├─ __init__.py
+│   ├─ conftest.py
+│   ├─ test_add_user.py
+│   ├─ test_get_user.py
+│   ├─ test_logout.py
+│   └─ test_phonebook.py
+├─ .env
+├─ docker-compose.yml
+├─ Dockerfile
+├─ pyproject.toml
+└─ requirements.txt
